@@ -1,0 +1,9 @@
+1:"$Sreact.fragment"
+2:I[36170,["/propozice-elektrizace-praha/_next/static/chunks/0z2wpqwbad35e.js","/propozice-elektrizace-praha/_next/static/chunks/0cenq28iu2639.js"],"ClientPageRoot"]
+3:I[70458,["/propozice-elektrizace-praha/_next/static/chunks/0z2wpqwbad35e.js","/propozice-elektrizace-praha/_next/static/chunks/0cenq28iu2639.js","/propozice-elektrizace-praha/_next/static/chunks/0ah35u.cy7wwn.js","/propozice-elektrizace-praha/_next/static/chunks/10zl9fh9v1351.js"],"default"]
+6:I[66695,["/propozice-elektrizace-praha/_next/static/chunks/0z2wpqwbad35e.js","/propozice-elektrizace-praha/_next/static/chunks/0cenq28iu2639.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/propozice-elektrizace-praha/_next/static/chunks/0ah35u.cy7wwn.js","async":true}],["$","script","script-1",{"src":"/propozice-elektrizace-praha/_next/static/chunks/10zl9fh9v1351.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"OK1Bkemzyp0loKCAf_Lqm"}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null
